@@ -62,6 +62,7 @@ looking_for: AI Engineer · Data Science · Machine Learning
 <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=flat-square"/>
 <img src="https://img.shields.io/badge/Machine_Learning-102230?style=flat-square"/>
 <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square"/>
+<img src="https://img.shields.io/badge/Neural_Networks-1C3C3C?style=flat-square&logo=Neural_Networks&logoColor=white"/>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
