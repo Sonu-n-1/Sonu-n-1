@@ -52,6 +52,7 @@ looking_for: AI Engineer · Data Science · Machine Learning
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tabule-4C72B0?style=flat-square&logo=tabule&logoColor=white"/>
 
 </td></tr>
 <tr><td valign="top">
