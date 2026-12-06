@@ -136,7 +136,7 @@ looking_for: AI Engineer · Data Science · Machine Learning
 
 <br/>
 
-## Quote I Believe In
+## Currently
 _"Open to work, Open to Learn new things."_  
 
 <!-- Footer -->
