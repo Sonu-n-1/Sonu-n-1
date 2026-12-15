@@ -25,7 +25,7 @@
 ## 🧭 About Me
 
 ```yaml
-role: AI & ML Undergrad, year of 2025
+role: AI & ML Undergrad
 focus: Artificial Intelligence · Machine Learning · Deep Learning · Neural Networks · Gen Ai & NLP, LLMs · Ai Agents
 currently: Building & Solving real-world AI problems and applications
 looking_for: AI Engineer · Data Science · Machine Learning
